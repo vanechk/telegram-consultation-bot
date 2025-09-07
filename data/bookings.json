@@ -1,0 +1,37 @@
+[
+  {
+    "id": "booking_1757275363322_209738941",
+    "state": "cancelled",
+    "userId": 209738941,
+    "username": "starvee",
+    "chatId": 209738941,
+    "contact": "@starvee",
+    "slotISO": "2025-09-08T21:00:00.000+03:00",
+    "summary": "Пропущено",
+    "ts": 1757275363322,
+    "cancelledAt": 1757275371271
+  },
+  {
+    "id": "booking_1757276661490_209738941",
+    "state": "cancelled",
+    "userId": 209738941,
+    "username": "starvee",
+    "chatId": 209738941,
+    "contact": "@starvee",
+    "slotISO": "2025-09-08T20:00:00.000+03:00",
+    "summary": "Хочу дених",
+    "ts": 1757276661490,
+    "cancelledAt": 1757277257044
+  },
+  {
+    "id": "booking_1757277221716_209738941",
+    "state": "confirmed",
+    "userId": 209738941,
+    "username": "starvee",
+    "chatId": 209738941,
+    "contact": "@starvee",
+    "slotISO": "2025-09-08T22:00:00.000+03:00",
+    "summary": "Аооаоаоаоао",
+    "ts": 1757277221716
+  }
+]

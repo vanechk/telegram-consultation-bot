@@ -121,6 +121,7 @@ bot.command('admin', async (ctx) => {
         await ctx.reply('Только админ');
         return;
     }
+    adminUI.reset();
     await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup, true);
 });
 bot.command('cancel', async (ctx) => {
@@ -147,6 +148,7 @@ bot.action('adm:root', async (ctx) => {
         await ctx.answerCbQuery('Только админ');
         return;
     }
+    adminUI.reset();
     await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup, true);
     await ctx.answerCbQuery();
 });

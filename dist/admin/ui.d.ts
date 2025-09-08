@@ -10,6 +10,7 @@ export declare class AdminUI {
     getFilterFreeOnly(): boolean;
     setWeekOffset(offset: number): void;
     getWeekOffset(): number;
+    reset(): void;
 }
 export declare const adminUI: AdminUI;
 //# sourceMappingURL=ui.d.ts.map

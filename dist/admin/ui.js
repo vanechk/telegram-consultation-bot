@@ -70,6 +70,9 @@ export class AdminUI {
     getWeekOffset() {
         return this.weekOffset;
     }
+    reset() {
+        this.msgId = undefined;
+    }
 }
 // Singleton instance
 export const adminUI = new AdminUI();

@@ -85,6 +85,10 @@ export class AdminUI {
   getWeekOffset(): number {
     return this.weekOffset;
   }
+
+  reset(): void {
+    this.msgId = undefined;
+  }
 }
 
 // Singleton instance

@@ -179,6 +179,7 @@ bot.command('admin', async (ctx) => {
     return;
   }
   
+  adminUI.reset();
   await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup, true);
 });
 
@@ -211,6 +212,7 @@ bot.action('adm:root', async (ctx) => {
     return;
   }
   
+  adminUI.reset();
   await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup, true);
   await ctx.answerCbQuery();
 });

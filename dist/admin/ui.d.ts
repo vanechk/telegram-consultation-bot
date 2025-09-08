@@ -5,7 +5,7 @@ export declare class AdminUI {
     filterFreeOnly: boolean;
     weekOffset: number;
     constructor();
-    upsert(bot: Telegraf<any>, html: string, reply_markup?: any): Promise<void>;
+    upsert(bot: Telegraf<any>, html: string, reply_markup?: any, forceNew?: boolean): Promise<void>;
     setFilterFreeOnly(value: boolean): void;
     getFilterFreeOnly(): boolean;
     setWeekOffset(offset: number): void;

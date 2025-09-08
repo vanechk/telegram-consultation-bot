@@ -179,7 +179,7 @@ bot.command('admin', async (ctx) => {
     return;
   }
   
-  await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup);
+  await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup, true);
 });
 
 bot.command('cancel', async (ctx) => {
@@ -211,7 +211,7 @@ bot.action('adm:root', async (ctx) => {
     return;
   }
   
-  await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup);
+  await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup, true);
   await ctx.answerCbQuery();
 });
 
@@ -666,7 +666,7 @@ bot.action('adm:back', async (ctx) => {
     return;
   }
   
-  await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup);
+  await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup, true);
   await ctx.answerCbQuery();
 });
 

@@ -121,7 +121,7 @@ bot.command('admin', async (ctx) => {
         await ctx.reply('Только админ');
         return;
     }
-    await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup);
+    await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup, true);
 });
 bot.command('cancel', async (ctx) => {
     if (ctx.session.adminAddRule) {
@@ -147,7 +147,7 @@ bot.action('adm:root', async (ctx) => {
         await ctx.answerCbQuery('Только админ');
         return;
     }
-    await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup);
+    await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup, true);
     await ctx.answerCbQuery();
 });
 bot.action('adm:slots', async (ctx) => {
@@ -521,7 +521,7 @@ bot.action('adm:back', async (ctx) => {
         await ctx.answerCbQuery('Только админ');
         return;
     }
-    await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup);
+    await adminUI.upsert(bot, '<b>Админ-панель</b>\nВыберите раздел.', getAdminRootKeyboard().reply_markup, true);
     await ctx.answerCbQuery();
 });
 // Обработчики кнопок
